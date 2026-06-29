@@ -1,0 +1,148 @@
+/* Calculator + history-card specific styles. */
+
+.calculator {
+  padding: 24px;
+}
+
+.display {
+  background: var(--muted);
+  border-radius: var(--radius-sm);
+  padding: 24px 20px;
+  text-align: right;
+  margin-bottom: 24px;
+}
+
+.display__preview {
+  height: 20px;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+.display__value {
+  margin-top: 4px;
+  font-size: 2.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  word-break: break-all;
+}
+
+@media (min-width: 768px) {
+  .display__value {
+    font-size: 3rem;
+  }
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.key {
+  height: 56px;
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 500;
+  transition: background-color 120ms ease, transform 80ms ease,
+    box-shadow 120ms ease;
+  user-select: none;
+}
+
+.key:hover {
+  background: var(--muted);
+}
+
+.key:active {
+  transform: scale(0.96);
+}
+
+.key--muted {
+  background: var(--muted);
+  border-color: transparent;
+}
+
+.key--muted:hover {
+  background: var(--muted-strong);
+}
+
+.key--accent {
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: transparent;
+}
+
+.key--accent:hover {
+  background: var(--muted-strong);
+}
+
+.key--accent.is-active {
+  background: var(--primary);
+  color: var(--primary-text);
+}
+
+.key--primary {
+  background: var(--primary);
+  color: var(--primary-text);
+  border-color: transparent;
+  box-shadow: 0 1px 2px rgba(31, 111, 235, 0.25);
+}
+
+.key--primary:hover {
+  background: var(--primary-hover);
+}
+
+.key--wide {
+  grid-column: span 2;
+}
+
+.key--full {
+  grid-column: span 4;
+}
+
+/* History card */
+
+.history__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.history__title {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.history__clear {
+  font-size: 0.75rem;
+  color: var(--text-soft);
+  transition: color 120ms ease;
+}
+
+.history__clear:hover {
+  color: var(--text);
+}
+
+.history__empty {
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+
+.history__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history__list li {
+  background: var(--muted);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+}
